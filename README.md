@@ -1,5 +1,5 @@
 # Hi, I'm Hassaan Ahmad Qasim  
-Software Engineering Graduate | ???? Aspiring Data Analyst | ???? Power BI | SQL | Python  
+Software Engineering Graduate | Aspiring Data Analyst | Power BI | SQL | Python  
 
 ---
 
@@ -35,9 +35,9 @@ I'm an expert in **Power BI dashboards**, **data cleaning**, and **visual storyt
 **GitHub** • **DAX** • **Data Cleaning** • **Dashboard Design**
 
 # Reach Out To Me
-???? [234hassaan@gmail.com](mailto:234hassaan@gmail.com)  
-???? [LinkedIn](https://www.linkedin.com/in/hassaanahmadqasim/)  
-????‍???? [GitHub](https://github.com/hassaanahmadqasim)
+[234hassaan@gmail.com](mailto:234hassaan@gmail.com)  
+[LinkedIn](https://www.linkedin.com/in/hassaanahmadqasim/)  
+[GitHub](https://github.com/hassaanahmadqasim)
 
 ---
 
