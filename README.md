@@ -5,10 +5,10 @@ Software Engineer moving into Analytics Engineering | SQL | Python | dbt | DuckD
 ---
 
 ## About Me
-I'm a Software Engineering graduate and CAD Development Engineer (C++), moving into data analytics and analytics engineering.
+I'm a Software Engineering graduate (Air University) with C++ CAD development experience, now focused on data analytics and analytics engineering.
 I like turning raw data into numbers people can trust: tested models, clear metrics, and dashboards that explain the business.
 
-Based in Islamabad, Pakistan. Open to roles in Pakistan, UAE, Oman and remote.
+Based in Pakistan. Open to roles in Pakistan, UAE, Oman and remote.
 
 ---
 
@@ -39,15 +39,11 @@ Python, DuckDB, dbt, GitHub Actions, Power BI
 ---
 
 ## Certifications
-**Deloitte Data Analytics Virtual Internship (Forage)**
-- Completed Deloitte's simulation of real-world data analytics and forensic technology
-- Built a Tableau dashboard to interpret and visualize client data
-- Used Excel to classify data and draw business insights
-- [View Certificate](https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy)
-
-**Microsoft Power BI Series (Get Started, Discover Data, For Beginners)**
-- Completed Microsoft Learn foundation courses on Power BI
-- Covered data modeling, cleaning and dashboarding
+- J.P. Morgan: Quantitative Research Job Simulation
+- BCG: Data Science Job Simulation
+- Deloitte Australia: Data Analytics Job Simulation
+- Microsoft: Discover Data Analysis
+- Microsoft: Get Started Building with Power BI
 
 ---
 
